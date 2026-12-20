@@ -113,6 +113,75 @@
           }
         }
       }
+    },
+    "muse-inference": {
+      "name": "Muse Inference",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8000/v1",
+        "apiKey": "muse-inference"
+      },
+      "models": {
+        "glimmer_1_5": {
+          "name": "Muse Glimmer 1.5 (local)",
+          "limit": {
+            "context": 131072,
+            "output": 32768
+          },
+          "capabilities": {
+            "input": ["text", "image"],
+            "output": ["text"],
+            "tools": true,
+            "reasoning": {
+              "supported": true,
+              "effort": ["low", "medium", "high", "xhigh"]
+            }
+          },
+          "compatibility": {
+            "maxTokensField": "max_tokens",
+            "supportsPromptCacheKey": false
+          },
+          "settings": {
+            "reasoningEffort": "low"
+          }
+        }
+      }
+    }
+  },
+  "provider": {
+    "magnitude": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Magnitude",
+      "options": {
+        "baseURL": "http://127.0.0.1:10100/inference/v1",
+        "apiKey": "magnitude-local"
+      },
+      "models": {
+        "hf:unsloth/Qwen3.6-35B-A3B-MTP-GGUF/Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf": {
+          "name": "Qwen3.6 35B-A3B (Q2)",
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "variants": {
+            "off": {
+              "reasoningEffort": "none"
+            },
+            "high": {
+              "reasoningEffort": "high"
+            }
+          }
+        }
+      }
     }
   }
 }

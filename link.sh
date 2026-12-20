@@ -34,6 +34,8 @@ ln -sfv \
 mkdir -p ${HOME}/.config/opencode
 ln -sfv ${DOTPATH}/opencode/opencode.jsonc ${HOME}/.config/opencode/opencode.jsonc
 ln -sfv ${DOTPATH}/opencode/AGENTS.md ${HOME}/.config/opencode/AGENTS.md
+mkdir -p ${HOME}/.config/opencode/plugins
+ln -sfv ${DOTPATH}/opencode/plugins/muse-inference.js ${HOME}/.config/opencode/plugins/muse-inference.js
 
 mkdir -p ${HOME}/.codex/
 ln -sfv ${DOTPATH}/codex/AGENTS.md ${HOME}/.codex/AGENTS.md
