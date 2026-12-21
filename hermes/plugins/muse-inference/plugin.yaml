@@ -1,0 +1,10 @@
+name: muse-inference
+version: "1.0.0"
+description: "Muse Glimmer 1.5 (muse-inference) サーバーを初回リクエスト時に自動起動し、一定時間使われなければ自動停止する。"
+author: "oki2a24"
+provides_hooks:
+  - pre_api_request
+  - post_api_request
+  - api_request_error
+  - pre_auxiliary_call
+  - post_auxiliary_call

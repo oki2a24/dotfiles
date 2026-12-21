@@ -23,6 +23,8 @@ ln -sfv ${DOTPATH}/zsh/.zshrc ${HOME}/.zshrc
 # ln -sfv ${DOTPATH}/.gemini/settings.json ${HOME}/.gemini/settings.json
 mkdir -p ${HOME}/.hermes/profiles/
 ln -sfv ${DOTPATH}/hermes_profiles/softwareengineer ${HOME}/.hermes/profiles/software-engineer
+mkdir -p ${HOME}/.hermes/plugins
+ln -sfnv ${DOTPATH}/hermes/plugins/muse-inference ${HOME}/.hermes/plugins/muse-inference
 mkdir -p ${HOME}/.config/zellij/
 ln -sfv ${DOTPATH}/zellij/config.kdl ${HOME}/.config/zellij/config.kdl
 
